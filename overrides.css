@@ -1,1 +1,142 @@
 .project-links{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem}.email-copy{align-self:flex-start;margin-top:1rem;background:transparent;border:1px solid var(--line);color:var(--ink);cursor:pointer;font:500 .7rem var(--font-mono);letter-spacing:.08em;padding:.7rem .9rem;text-transform:uppercase}.email-copy:hover,.email-copy:focus-visible{border-color:var(--lime);color:var(--lime)}.email-feedback{min-height:1.4em;margin:.7rem 0 0;color:var(--lime);font:.7rem var(--font-mono)}.education-note{border-top:1px solid var(--line);margin:4rem 0 0 33.333%;max-width:42rem;padding-top:1.5rem}.education-note p:last-child{color:var(--muted);font-size:1rem;line-height:1.7;margin:0}@media(max-width:740px){.project-links{grid-column:2}.education-note{margin-left:0}}
+
+#projects .project-division {
+  margin-top: clamp(4rem, 8vw, 8rem);
+  padding-top: clamp(3rem, 6vw, 5rem);
+  border-top: 1px solid var(--line);
+}
+
+#projects .project-carousel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr) minmax(0, 1fr);
+  grid-template-areas: "previous feature next" "thumbnails thumbnails thumbnails";
+  align-items: center;
+  gap: clamp(.75rem, 2vw, 2rem);
+  margin-top: clamp(2rem, 5vw, 5rem);
+  padding-top: 2rem;
+}
+
+#projects .project-feature {
+  grid-area: feature;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  min-width: 0;
+  min-height: 22rem;
+  padding: clamp(1.25rem, 3vw, 3rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+#projects .project-feature h3 {
+  margin: 0;
+  font-size: clamp(1.65rem, 3vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -.06em;
+  overflow-wrap: anywhere;
+}
+
+#projects .project-feature p {
+  max-width: 42rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: .95rem;
+  line-height: 1.7;
+}
+
+#projects .project-feature .project-links {
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: .5rem;
+}
+
+#projects .project-feature .button {
+  gap: .75rem;
+  max-width: 100%;
+}
+
+#projects .project-previous { grid-area: previous; text-align: left; }
+#projects .project-next { grid-area: next; text-align: right; }
+
+#projects .project-neighbor,
+#projects .project-thumbnail {
+  min-width: 0;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+#projects .project-neighbor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: .55rem;
+  min-height: 6.5rem;
+  padding: .8rem;
+}
+
+#projects .project-next { align-items: flex-end; }
+
+#projects .project-direction {
+  color: var(--muted);
+  font: 500 .72rem var(--font-mono);
+}
+
+#projects .project-neighbor-title {
+  font: 600 .85rem/1.4 var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+#projects .project-thumbnails {
+  grid-area: thumbnails;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+#projects .project-thumbnail {
+  display: flex;
+  flex: 0 0 5.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .45rem;
+  min-height: 5.25rem;
+  padding: .65rem;
+  text-align: left;
+}
+
+#projects .project-thumbnail .project-index { color: var(--muted); }
+
+#projects .project-thumbnail-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font: 600 .67rem/1.3 var(--font-display);
+}
+
+#projects .project-neighbor:hover,
+#projects .project-thumbnail:hover,
+#projects .project-thumbnail[aria-current="true"] {
+  border-color: var(--lime);
+}
+
+#projects .project-thumbnail[aria-current="true"] { background: var(--surface); }
+#projects .project-thumbnail[aria-current="true"] .project-index { color: var(--lime); }
+
+@media(max-width:740px) {
+  #projects .project-carousel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "feature feature" "previous next" "thumbnails thumbnails";
+    align-items: stretch;
+    padding-top: 1.25rem;
+  }
+
+  #projects .project-feature { min-height: 0; }
+}

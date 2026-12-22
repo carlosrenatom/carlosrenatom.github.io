@@ -56,8 +56,35 @@
       </section>
 
       <section class="section projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-top reveal"><div><p class="eyebrow" data-i18n="projects.eyebrow">03 — PROJETOS SELECIONADOS</p><h2 id="projects-title" data-i18n-html="projects.title">Aprender é melhor<br />quando se <em>constrói.</em></h2></div><p class="section-intro" data-i18n="projects.intro">Projetos que transformam requisitos em experiências úteis, acessíveis e bem organizadas.</p></div>
-        <div class="project-list" id="project-list"></div>
+        <div class="section-top reveal"><div><p class="eyebrow" data-i18n="projects.eyebrow">03 — PROJETOS SELECIONADOS</p><h2 id="projects-title" data-i18n="projects.title">Projetos</h2></div><p class="section-intro" data-i18n="projects.intro">Projetos que transformam requisitos em experiências úteis, acessíveis e bem organizadas.</p></div>
+        <div class="project-list project-carousel reveal" id="project-list" data-project-group="closed" role="group" aria-labelledby="projects-title">
+          <article class="project-feature" id="closed-feature" aria-live="polite" aria-atomic="true"></article>
+          <button class="project-neighbor project-previous" type="button" data-project-step="-1" aria-controls="closed-feature">
+            <span class="project-direction"><span aria-hidden="true">←</span> <span data-i18n="projects.previous">Anterior</span></span>
+            <span class="project-neighbor-title"></span>
+          </button>
+          <button class="project-neighbor project-next" type="button" data-project-step="1" aria-controls="closed-feature">
+            <span class="project-direction"><span data-i18n="projects.next">Próximo</span> <span aria-hidden="true">→</span></span>
+            <span class="project-neighbor-title"></span>
+          </button>
+          <div class="project-thumbnails"></div>
+        </div>
+
+        <section class="project-division" aria-labelledby="open-source-title">
+          <div class="section-top reveal"><h2 id="open-source-title" data-i18n="projects.openSourceTitle">Projetos Open Source</h2></div>
+          <div class="project-list project-carousel reveal" id="open-source-list" data-project-group="openSource" role="group" aria-labelledby="open-source-title">
+            <article class="project-feature" id="open-source-feature" aria-live="polite" aria-atomic="true"></article>
+            <button class="project-neighbor project-previous" type="button" data-project-step="-1" aria-controls="open-source-feature">
+              <span class="project-direction"><span aria-hidden="true">←</span> <span data-i18n="projects.previous">Anterior</span></span>
+              <span class="project-neighbor-title"></span>
+            </button>
+            <button class="project-neighbor project-next" type="button" data-project-step="1" aria-controls="open-source-feature">
+              <span class="project-direction"><span data-i18n="projects.next">Próximo</span> <span aria-hidden="true">→</span></span>
+              <span class="project-neighbor-title"></span>
+            </button>
+            <div class="project-thumbnails"></div>
+          </div>
+        </section>
       </section>
 
       <section class="section journey-section" id="journey" aria-labelledby="journey-title">
