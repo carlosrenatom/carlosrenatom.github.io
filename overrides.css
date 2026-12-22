@@ -22,12 +22,9 @@
   align-items: center;
   justify-content: center;
   min-width: 0;
-  min-height: 31rem;
-  padding: clamp(1.25rem, 3vw, 2.75rem);
-  background: var(--surface);
-  border: 1px solid var(--line);
+  min-height: clamp(34.25rem, 45vw, 38.25rem);
+  padding: clamp(.75rem, 1.5vw, 1.75rem);
   text-align: center;
-  overflow: hidden;
 }
 
 #projects .project-feature-content {
@@ -39,12 +36,27 @@
 }
 
 #projects .project-mark-stage {
-  width: clamp(4.75rem, 9vw, 7rem);
-  height: clamp(4.75rem, 9vw, 7rem);
+  position: relative;
+  width: clamp(9rem, 17vw, 15rem);
+  height: clamp(9rem, 17vw, 15rem);
   display: grid;
   place-items: center;
-  margin: .45rem 0;
+  margin: 1rem 0 2rem;
   color: var(--lime);
+}
+
+#projects .project-mark-stage::after {
+  content: "";
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  bottom: -.85rem;
+  height: .75rem;
+  border-radius: 50%;
+  background: var(--lime);
+  filter: blur(13px);
+  opacity: .16;
+  pointer-events: none;
 }
 
 #projects .project-mark {
@@ -56,13 +68,22 @@
 
 #projects .project-mark-stage img { border-radius: 12px; }
 
-#projects .project-carousel.is-visible .project-mark-stage {
-  animation: project-mark-float 4s ease-in-out;
+#projects .project-carousel.is-visible .project-mark-stage .project-mark {
+  animation: project-mark-float 4.8s ease-in-out infinite;
+}
+
+#projects .project-carousel.is-visible .project-mark-stage::after {
+  animation: project-mark-shadow 4.8s ease-in-out infinite;
 }
 
 @keyframes project-mark-float {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
+  50% { transform: translateY(-18px); }
+}
+
+@keyframes project-mark-shadow {
+  0%, 100% { transform: scaleX(1); opacity: .16; }
+  50% { transform: scaleX(.8); opacity: .09; }
 }
 
 #projects .project-feature h3 {
@@ -119,6 +140,10 @@
 
 #projects .project-next { align-items: flex-end; }
 
+@media(min-width:741px) {
+  #projects .project-neighbor { transform: translateY(-5rem); }
+}
+
 #projects .project-direction {
   color: var(--muted);
   font: 500 .72rem var(--font-mono);
@@ -173,7 +198,8 @@
 #projects .project-thumbnail[aria-current="true"] .project-index { color: var(--lime); }
 
 @media(prefers-reduced-motion: reduce) {
-  #projects .project-carousel.is-visible .project-mark-stage { animation: none; }
+  #projects .project-carousel.is-visible .project-mark-stage .project-mark,
+  #projects .project-carousel.is-visible .project-mark-stage::after { animation: none; }
 }
 
 @media(max-width:740px) {
@@ -184,13 +210,13 @@
     padding-top: 1.25rem;
   }
 
-  #projects .project-feature { min-height: 25rem; }
+  #projects .project-feature { min-height: 29rem; }
 }
 
 @media(max-width:480px) {
-  #projects .project-feature { min-height: 30.75rem; }
+  #projects .project-feature { min-height: 36rem; }
 }
 
 @media(max-width:360px) {
-  #projects .project-feature { min-height: 34.25rem; }
+  #projects .project-feature { min-height: 38.5rem; }
 }
