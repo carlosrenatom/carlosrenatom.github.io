@@ -4,25 +4,25 @@ const content = {
     hero:{availability:'Disponível para oportunidades',eyebrow:'01 — PORTFÓLIO / 2026',title:'Construindo experiências digitais <em>claras</em> e funcionais.',copy:'Sou Carlos Renato, desenvolvedor web e software. Transformo ideias e necessidades reais em interfaces e sistemas que fazem sentido para as pessoas.',projects:'Explorar projetos',email:'Vamos conversar',scroll:'Role para descobrir'},
     about:{eyebrow:'SOBRE MIM',title:'Código com intenção.<br /><em>Aprendizado</em> em movimento.',caption:'Meu espaço de criação — onde ideias viram interfaces.',p1:'Sou desenvolvedor web e software, com experiência em interfaces, integrações com APIs e evolução de sistemas. Atualmente atuo na Izzyblue Sistemas e também desenvolvo projetos freelance.',p2:'Trago uma base que passa por suporte técnico, contato direto com usuários e desenvolvimento de produtos como o Ativio, uma plataforma para personal trainers, e a Acartoex. Gosto de transformar necessidades reais em soluções simples, responsivas e bem organizadas.',link:'Conheça minha jornada'},
     projects:{eyebrow:'03 — PROJETOS SELECIONADOS',title:'Projetos',openSourceTitle:'Projetos Open Source',intro:'Projetos que transformam requisitos em experiências úteis, acessíveis e bem organizadas.',previous:'Anterior',next:'Próximo',show:'Mostrar projeto',access:'Acessar projeto',github:'Abrir no GitHub',site:'Visitar site'},
-    journey:{eyebrow:'JORNADA',title:'Em constante<br /><em>construção.</em>',educationLabel:'FORMAÇÃO EM CURSO',education:'Bacharelado em Engenharia de Software — UNOPAR, 2022–2027.'},skills:{eyebrow:'05 — FERRAMENTAS',title:'Tecnologia a serviço<br />da <em>experiência.</em>'},
+    journey:{eyebrow:'JORNADA',title:'Em constante<br /><em>construção.</em>',linkedin:'Veja minha trajetória no LinkedIn'},skills:{eyebrow:'05 — FERRAMENTAS',title:'Tecnologia a serviço<br />da <em>experiência.</em>'},
     contact:{eyebrow:'06 — CONTATO',title:'Vamos criar algo<br /><em>relevante?</em>',copy:'Aberto a oportunidades, colaborações e boas conversas.',copyEmail:'Copiar e-mail',copied:'E-mail copiado.'},footer:'Feito com intenção.',
     projectsData:{
       closed:[
-        {title:'Ativio',description:'Plataforma para personal trainers e alunos, com prescrição e acompanhamento de treinos, avaliações físicas, evolução e agendamento integrado ao Google Agenda.',tech:['Next.js','TypeScript','React Native','Expo','Node.js','Express','PostgreSQL','Prisma'],url:'https://ativio.netlify.app/'},
-        {title:'Acartoex',description:'Site institucional e plataforma de gestão para uma empresa de drywall e gesso acartonado, com áreas técnica e administrativa.',tech:['React','TypeScript','FastAPI','MySQL'],url:'https://acartoex.com.br/'}
+        {title:'Ativio',description:'Plataforma para personal trainers e alunos, com prescrição e acompanhamento de treinos, avaliações físicas, evolução e agendamento integrado ao Google Agenda.',tech:['Next.js','TypeScript','React Native','Expo','Node.js','Express','PostgreSQL','Prisma'],mark:'ativio',url:'https://ativio.netlify.app/'},
+        {title:'Acartoex',description:'Site institucional e plataforma de gestão para uma empresa de drywall e gesso acartonado, com áreas técnica e administrativa.',tech:['React','TypeScript','FastAPI','MySQL'],mark:'acartoex',url:'https://acartoex.com.br/'}
       ],
       openSource:[
-        {title:'API de Biblioteca',description:'API REST para livros, autores, usuários e empréstimos, com autenticação, validação de disponibilidade e multa por atraso.',tech:['FastAPI','Python','JWT'],url:'https://github.com/carlosrenatom/01-fastapi-biblioteca-api'},
-        {title:'Gestão de Clínica',description:'Pacientes, médicos, especialidades e agendamentos com validação de conflitos de horário, painel web e API.',tech:['Django','DRF','Bootstrap'],url:'https://github.com/carlosrenatom/02-django-clinica-gestao'},
-        {title:'Kanban em Equipe',description:'Quadro Kanban com projetos e tarefas, arrastar e soltar, filtros por prioridade e atualizações em tempo real.',tech:['PocketBase','Realtime'],url:'https://github.com/carlosrenatom/03-pocketbase-kanban'},
-        {title:'Explorações Interativas',description:'Lições ramificadas que respondem ao aluno, com dicas, feedback e progresso.',tech:['FastAPI','JavaScript'],url:'https://github.com/carlosrenatom/04-interactive-explorations'},
-        {title:'Finanças Pessoais',description:'App com saldo, receitas, despesas, gráfico por categoria e metas de economia.',tech:['Flutter','Dart','SQLite'],url:'https://github.com/carlosrenatom/05-flutter-financas'},
-        {title:'Dashboard de Vendas',description:'KPIs e gráficos de vendas com modelo de ML prevendo a receita dos próximos 14 dias.',tech:['pandas','scikit-learn','Streamlit'],url:'https://github.com/carlosrenatom/06-data-dashboard'},
-        {title:'Chatbot de Atendimento',description:'Chatbot que responde a partir de uma base de conhecimento, cita a fonte e admite quando não sabe.',tech:['FastAPI','Hugging Face'],url:'https://github.com/carlosrenatom/07-chatbot'},
-        {title:'Aventura 2D',description:'Jogo de plataforma 2D com moedas, inimigos, 3 fases, vidas e recorde salvo.',tech:['Godot','GDScript'],url:'https://github.com/carlosrenatom/08-godot-game'},
-        {title:'Todo Lens',description:'Extensão que encontra, lista e gerencia comentários TODO, FIXME e NOTE.',tech:['TypeScript','VS Code API'],url:'https://github.com/carlosrenatom/09-vscode-extension'},
-        {title:'Sistema de Gestão do Futebol Infantil',description:'Uma plataforma para apoiar a organização de atletas, treinos, presença, comunicados e relatórios de um programa municipal.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil',siteUrl:'https://treinoinfantil.netlify.app/'},
-        {title:'Laboratório de Desenvolvimento',description:'Uma coleção em evolução de interfaces, experimentos e soluções práticas para desenvolvimento web.',tech:['Web'],url:'https://github.com/carlosrenatom'}
+        {title:'API de Biblioteca',description:'API REST para livros, autores, usuários e empréstimos, com autenticação, validação de disponibilidade e multa por atraso.',tech:['FastAPI','Python','JWT'],mark:'library',url:'https://github.com/carlosrenatom/01-fastapi-biblioteca-api'},
+        {title:'Gestão de Clínica',description:'Pacientes, médicos, especialidades e agendamentos com validação de conflitos de horário, painel web e API.',tech:['Django','DRF','Bootstrap'],mark:'clinic',url:'https://github.com/carlosrenatom/02-django-clinica-gestao'},
+        {title:'Kanban em Equipe',description:'Quadro Kanban com projetos e tarefas, arrastar e soltar, filtros por prioridade e atualizações em tempo real.',tech:['PocketBase','Realtime'],mark:'kanban',url:'https://github.com/carlosrenatom/03-pocketbase-kanban'},
+        {title:'Explorações Interativas',description:'Lições ramificadas que respondem ao aluno, com dicas, feedback e progresso.',tech:['FastAPI','JavaScript'],mark:'explorations',url:'https://github.com/carlosrenatom/04-interactive-explorations'},
+        {title:'Finanças Pessoais',description:'App com saldo, receitas, despesas, gráfico por categoria e metas de economia.',tech:['Flutter','Dart','SQLite'],mark:'finance',url:'https://github.com/carlosrenatom/05-flutter-financas'},
+        {title:'Dashboard de Vendas',description:'KPIs e gráficos de vendas com modelo de ML prevendo a receita dos próximos 14 dias.',tech:['pandas','scikit-learn','Streamlit'],mark:'dashboard',url:'https://github.com/carlosrenatom/06-data-dashboard'},
+        {title:'Chatbot de Atendimento',description:'Chatbot que responde a partir de uma base de conhecimento, cita a fonte e admite quando não sabe.',tech:['FastAPI','Hugging Face'],mark:'chatbot',url:'https://github.com/carlosrenatom/07-chatbot'},
+        {title:'Aventura 2D',description:'Jogo de plataforma 2D com moedas, inimigos, 3 fases, vidas e recorde salvo.',tech:['Godot','GDScript'],mark:'adventure',url:'https://github.com/carlosrenatom/08-godot-game'},
+        {title:'Todo Lens',description:'Extensão que encontra, lista e gerencia comentários TODO, FIXME e NOTE.',tech:['TypeScript','VS Code API'],mark:'todo',url:'https://github.com/carlosrenatom/09-vscode-extension'},
+        {title:'Sistema de Gestão do Futebol Infantil',description:'Uma plataforma para apoiar a organização de atletas, treinos, presença, comunicados e relatórios de um programa municipal.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil',siteUrl:'https://treinoinfantil.netlify.app/'},
+        {title:'Laboratório de Desenvolvimento',description:'Uma coleção em evolução de interfaces, experimentos e soluções práticas para desenvolvimento web.',tech:['Web'],mark:'lab',url:'https://github.com/carlosrenatom'}
       ]
     },
     timeline:[['2026 — agora','IA aplicada e engenharia de prompts','Criação e refinamento de prompts para pesquisa, estruturação de ideias, documentação e apoio ao desenvolvimento. Uso iterativo de IA generativa com validação humana e foco em resultados úteis.'],['2026 — agora','Desenvolvedor Web freelance','Desenvolvimento de sites e sistemas responsivos com dashboards, autenticação, integração de backend e organização de informações. O Ativio e a Acartoex são projetos em destaque.'],['2025 — agora','Desenvolvedor Web e Software — Izzyblue Sistemas','Desenvolvimento e manutenção de interfaces web, implementação de funcionalidades, correção de bugs, integrações com APIs e banco de dados, e apoio à evolução de sistemas internos.'],['2024 — 2025','Suporte ao cliente — Hello Sistemas','Atendimento técnico, diagnóstico de problemas e acompanhamento de chamados. Essa experiência fortaleceu a escuta de usuários e a tradução de demandas em soluções práticas.'],['2015 — 2022','Técnico em Informática freelance','Suporte a usuários, manutenção de computadores, configuração de sistemas e resolução de problemas técnicos para clientes.']],
@@ -33,25 +33,25 @@ const content = {
     hero:{availability:'Open to opportunities',eyebrow:'01 — PORTFOLIO / 2026',title:'Building <em>clear</em> and functional digital experiences.',copy:'I am Carlos Renato, a web and software developer. I turn ideas and real needs into interfaces and systems that make sense to people.',projects:'Explore projects',email:'Let’s talk',scroll:'Scroll to discover'},
     about:{eyebrow:'ABOUT ME',title:'Code with intention.<br /><em>Learning</em> in motion.',caption:'My creative space — where ideas become interfaces.',p1:'I am a web and software developer with experience in interfaces, API integrations, and system evolution. I currently work at Izzyblue Sistemas while also building freelance projects.',p2:'My background combines technical support, direct contact with users, and products such as Ativio, a platform for personal trainers, and Acartoex. I enjoy turning real needs into simple, responsive, and well-organized solutions.',link:'Discover my journey'},
     projects:{eyebrow:'03 — SELECTED PROJECTS',title:'Projects',openSourceTitle:'Open Source Projects',intro:'Projects that turn requirements into useful, accessible, and well-organized experiences.',previous:'Previous',next:'Next',show:'Show project',access:'Open project',github:'Open on GitHub',site:'Visit site'},
-    journey:{eyebrow:'JOURNEY',title:'Always under<br /><em>construction.</em>',educationLabel:'EDUCATION IN PROGRESS',education:'Bachelor’s degree in Software Engineering — UNOPAR, 2022–2027.'},skills:{eyebrow:'05 — TOOLS',title:'Technology serving<br />the <em>experience.</em>'},
+    journey:{eyebrow:'JOURNEY',title:'Always under<br /><em>construction.</em>',linkedin:'See my career on LinkedIn'},skills:{eyebrow:'05 — TOOLS',title:'Technology serving<br />the <em>experience.</em>'},
     contact:{eyebrow:'06 — CONTACT',title:'Shall we create<br />something <em>meaningful?</em>',copy:'Open to opportunities, collaborations, and good conversations.',copyEmail:'Copy email',copied:'Email copied.'},footer:'Made with intention.',
     projectsData:{
       closed:[
-        {title:'Ativio',description:'A platform for personal trainers and students, with workout programming and tracking, physical assessments, progress monitoring, and scheduling integrated with Google Calendar.',tech:['Next.js','TypeScript','React Native','Expo','Node.js','Express','PostgreSQL','Prisma'],url:'https://ativio.netlify.app/login'},
-        {title:'Acartoex',description:'An institutional website and management platform for a drywall and gypsum board company, with technical and administrative areas.',tech:['React','TypeScript','FastAPI','MySQL'],url:'https://acartoex.com.br/'}
+        {title:'Ativio',description:'A platform for personal trainers and students, with workout programming and tracking, physical assessments, progress monitoring, and scheduling integrated with Google Calendar.',tech:['Next.js','TypeScript','React Native','Expo','Node.js','Express','PostgreSQL','Prisma'],mark:'ativio',url:'https://ativio.netlify.app/'},
+        {title:'Acartoex',description:'An institutional website and management platform for a drywall and gypsum board company, with technical and administrative areas.',tech:['React','TypeScript','FastAPI','MySQL'],mark:'acartoex',url:'https://acartoex.com.br/'}
       ],
       openSource:[
-        {title:'Library API',description:'REST API for books, authors, users, and loans, with authentication, availability validation, and overdue fines.',tech:['FastAPI','Python','JWT'],url:'https://github.com/carlosrenatom/01-fastapi-biblioteca-api'},
-        {title:'Clinic Management',description:'Patients, doctors, specialties, and appointments with scheduling conflict validation, a web dashboard, and an API.',tech:['Django','DRF','Bootstrap'],url:'https://github.com/carlosrenatom/02-django-clinica-gestao'},
-        {title:'Team Kanban',description:'Kanban board with projects and tasks, drag and drop, priority filters, and real-time updates.',tech:['PocketBase','Realtime'],url:'https://github.com/carlosrenatom/03-pocketbase-kanban'},
-        {title:'Interactive Explorations',description:'Branching lessons that respond to the learner, with hints, feedback, and progress tracking.',tech:['FastAPI','JavaScript'],url:'https://github.com/carlosrenatom/04-interactive-explorations'},
-        {title:'Personal Finance',description:'App with balances, income, expenses, a spending chart by category, and savings goals.',tech:['Flutter','Dart','SQLite'],url:'https://github.com/carlosrenatom/05-flutter-financas'},
-        {title:'Sales Dashboard',description:'Sales KPIs and charts with an ML model forecasting revenue over the next 14 days.',tech:['pandas','scikit-learn','Streamlit'],url:'https://github.com/carlosrenatom/06-data-dashboard'},
-        {title:'Customer Service Chatbot',description:'A chatbot that answers from a knowledge base, cites its sources, and acknowledges when it does not know the answer.',tech:['FastAPI','Hugging Face'],url:'https://github.com/carlosrenatom/07-chatbot'},
-        {title:'2D Adventure',description:'A 2D platform game with coins, enemies, 3 levels, lives, and a saved high score.',tech:['Godot','GDScript'],url:'https://github.com/carlosrenatom/08-godot-game'},
-        {title:'Todo Lens',description:'An extension that finds, lists, and manages TODO, FIXME, and NOTE comments.',tech:['TypeScript','VS Code API'],url:'https://github.com/carlosrenatom/09-vscode-extension'},
-        {title:'Youth Football Management System',description:'A platform that supports the organization of athletes, training sessions, attendance, announcements, and reports for a municipal program.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil',siteUrl:'https://treinoinfantil.netlify.app/'},
-        {title:'Development Lab',description:'An evolving collection of interfaces, experiments, and practical web development solutions.',tech:['Web'],url:'https://github.com/carlosrenatom'}
+        {title:'Library API',description:'REST API for books, authors, users, and loans, with authentication, availability validation, and overdue fines.',tech:['FastAPI','Python','JWT'],mark:'library',url:'https://github.com/carlosrenatom/01-fastapi-biblioteca-api'},
+        {title:'Clinic Management',description:'Patients, doctors, specialties, and appointments with scheduling conflict validation, a web dashboard, and an API.',tech:['Django','DRF','Bootstrap'],mark:'clinic',url:'https://github.com/carlosrenatom/02-django-clinica-gestao'},
+        {title:'Team Kanban',description:'Kanban board with projects and tasks, drag and drop, priority filters, and real-time updates.',tech:['PocketBase','Realtime'],mark:'kanban',url:'https://github.com/carlosrenatom/03-pocketbase-kanban'},
+        {title:'Interactive Explorations',description:'Branching lessons that respond to the learner, with hints, feedback, and progress tracking.',tech:['FastAPI','JavaScript'],mark:'explorations',url:'https://github.com/carlosrenatom/04-interactive-explorations'},
+        {title:'Personal Finance',description:'App with balances, income, expenses, a spending chart by category, and savings goals.',tech:['Flutter','Dart','SQLite'],mark:'finance',url:'https://github.com/carlosrenatom/05-flutter-financas'},
+        {title:'Sales Dashboard',description:'Sales KPIs and charts with an ML model forecasting revenue over the next 14 days.',tech:['pandas','scikit-learn','Streamlit'],mark:'dashboard',url:'https://github.com/carlosrenatom/06-data-dashboard'},
+        {title:'Customer Service Chatbot',description:'A chatbot that answers from a knowledge base, cites its sources, and acknowledges when it does not know the answer.',tech:['FastAPI','Hugging Face'],mark:'chatbot',url:'https://github.com/carlosrenatom/07-chatbot'},
+        {title:'2D Adventure',description:'A 2D platform game with coins, enemies, 3 levels, lives, and a saved high score.',tech:['Godot','GDScript'],mark:'adventure',url:'https://github.com/carlosrenatom/08-godot-game'},
+        {title:'Todo Lens',description:'An extension that finds, lists, and manages TODO, FIXME, and NOTE comments.',tech:['TypeScript','VS Code API'],mark:'todo',url:'https://github.com/carlosrenatom/09-vscode-extension'},
+        {title:'Youth Football Management System',description:'A platform that supports the organization of athletes, training sessions, attendance, announcements, and reports for a municipal program.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil',siteUrl:'https://treinoinfantil.netlify.app/'},
+        {title:'Development Lab',description:'An evolving collection of interfaces, experiments, and practical web development solutions.',tech:['Web'],mark:'lab',url:'https://github.com/carlosrenatom'}
       ]
     },
     timeline:[['2026 — now','Applied AI and prompt engineering','Creating and refining prompts for research, idea structuring, documentation, and development support. Using generative AI iteratively with human validation and a focus on useful outcomes.'],['2026 — now','Freelance Web Developer','Building responsive websites and systems with dashboards, authentication, backend integrations, and clear information architecture. Ativio and Acartoex are featured projects.'],['2025 — now','Web and Software Developer — Izzyblue Sistemas','Developing and maintaining web interfaces, shipping features, fixing bugs, integrating APIs and databases, and helping internal systems evolve.'],['2024 — 2025','Customer Support Assistant — Hello Sistemas','Provided technical support, investigated issues, and tracked requests. This experience sharpened my ability to listen to users and turn needs into practical solutions.'],['2015 — 2022','Freelance IT Technician','Supported users, maintained computers, configured systems, and solved technical issues directly for clients.']],
@@ -66,7 +66,14 @@ const projectSelections={closed:0,openSource:0};
 const formatProjectNumber=(number)=>String(number).padStart(2,'0');
 const wrapProjectIndex=(index,total)=>(index+total)%total;
 
-function renderProjectGroup(group,data){
+function renderProjectMark(project){
+  if(project.mark==='acartoex'){
+    return '<img class="project-mark" src="assets/project-acartoex.ico" alt="" />';
+  }
+  return `<svg class="project-mark" aria-hidden="true" focusable="false"><use href="assets/project-marks.svg#${project.mark}"></use></svg>`;
+}
+
+function renderProjectGroup(group,data,direction=0){
   const key=group.dataset.projectGroup;
   const projects=data.projectsData[key];
   const labels=data.projects;
@@ -76,14 +83,23 @@ function renderProjectGroup(group,data){
   const linkLabel=key==='closed'?labels.access:labels.github;
 
   feature.innerHTML=`
-    <span class="project-index">${formatProjectNumber(index+1)} / ${formatProjectNumber(projects.length)}</span>
-    <h3>${project.title}</h3>
-    <div class="project-tech">${project.tech.map((tag)=>`<span>${tag}</span>`).join('')}</div>
-    <p>${project.description}</p>
-    <div class="project-links">
+    <div class="project-feature-content">
+      <span class="project-index">${formatProjectNumber(index+1)} / ${formatProjectNumber(projects.length)}</span>
+      <div class="project-mark-stage" aria-hidden="true">${renderProjectMark(project)}</div>
+      <h3>${project.title}</h3>
+      <p>${project.description}</p>
+      <div class="project-links">
       <a class="button button-primary" href="${project.url}" target="_blank" rel="noreferrer">${linkLabel} <span aria-hidden="true">↗</span></a>
       ${project.siteUrl?`<a class="button" href="${project.siteUrl}" target="_blank" rel="noreferrer">${labels.site} <span aria-hidden="true">↗</span></a>`:''}
+      </div>
     </div>`;
+
+  if(direction && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    feature.querySelector('.project-feature-content').animate(
+      [{opacity:0,transform:`translateX(${direction*18}px)`},{opacity:1,transform:'translateX(0)'}],
+      {duration:320,easing:'cubic-bezier(.22,.61,.36,1)'}
+    );
+  }
 
   group.querySelectorAll('[data-project-step]').forEach((button)=>{
     const step=Number(button.dataset.projectStep);
@@ -94,15 +110,14 @@ function renderProjectGroup(group,data){
 
   const thumbnails=group.querySelector('.project-thumbnails');
   if(!thumbnails.children.length){
-    thumbnails.innerHTML=projects.map((_,position)=>`
+    thumbnails.innerHTML=projects.map((item,position)=>`
       <button class="project-thumbnail" type="button" data-project-index="${position}" aria-controls="${feature.id}">
+        <span class="project-thumbnail-mark" aria-hidden="true">${renderProjectMark(item)}</span>
         <span class="project-index">${formatProjectNumber(position+1)}</span>
-        <span class="project-thumbnail-title"></span>
       </button>`).join('');
   }
   Array.from(thumbnails.children).forEach((button,position)=>{
     const title=projects[position].title;
-    button.querySelector('.project-thumbnail-title').textContent=title;
     button.setAttribute('aria-label',`${labels.show} ${formatProjectNumber(position+1)} — ${title}`);
     button.title=title;
     if(position===index) button.setAttribute('aria-current','true');
@@ -117,10 +132,13 @@ projectGroups.forEach((group)=>{
     const key=group.dataset.projectGroup;
     const data=content[language];
     const index=projectSelections[key];
-    projectSelections[key]=button.hasAttribute('data-project-index')
+    const nextIndex=button.hasAttribute('data-project-index')
       ?Number(button.dataset.projectIndex)
       :wrapProjectIndex(index+Number(button.dataset.projectStep),data.projectsData[key].length);
-    renderProjectGroup(group,data);
+    if(nextIndex===index) return;
+    projectSelections[key]=nextIndex;
+    const direction=Number(button.dataset.projectStep)||Math.sign(nextIndex-index);
+    renderProjectGroup(group,data,direction);
   });
 });
 
