@@ -8,7 +8,7 @@ const content = {
     contact:{eyebrow:'06 — CONTATO',title:'Vamos criar algo<br /><em>relevante?</em>',copy:'Aberto a oportunidades, colaborações e boas conversas.',copyEmail:'Copiar e-mail',copied:'E-mail copiado.'},footer:'Feito com intenção.',
     projectsData:{
       closed:[
-        {title:'Ativio',description:'Plataforma para personal trainers e alunos, com prescrição e acompanhamento de treinos, avaliações físicas, evolução e agendamento integrado ao Google Agenda.',tech:['Next.js','TypeScript','React Native','Expo','Node.js','Express','PostgreSQL','Prisma'],url:'https://ativio.netlify.app/login'},
+        {title:'Ativio',description:'Plataforma para personal trainers e alunos, com prescrição e acompanhamento de treinos, avaliações físicas, evolução e agendamento integrado ao Google Agenda.',tech:['Next.js','TypeScript','React Native','Expo','Node.js','Express','PostgreSQL','Prisma'],url:'https://ativio.netlify.app/'},
         {title:'Acartoex',description:'Site institucional e plataforma de gestão para uma empresa de drywall e gesso acartonado, com áreas técnica e administrativa.',tech:['React','TypeScript','FastAPI','MySQL'],url:'https://acartoex.com.br/'}
       ],
       openSource:[
