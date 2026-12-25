@@ -3,6 +3,10 @@
   <symbol id="ativio" viewBox="0 0 64 64">
     <path fill="currentColor" d="M3 51 26 11h12l23 40H47L32 24 16 51H3Zm19 0 6-10 10-5 5 9-15 7-6-1Z"/>
   </symbol>
+  <!-- Acartoex monogram redrawn as a vector from the site's favicon. -->
+  <symbol id="acartoex" viewBox="0 0 48 48">
+    <path fill="#236fc7" fill-rule="evenodd" d="M18.2 1h12.6L47.8 47H35.2l-3.5-9H16.4l-3.5 9H.2ZM24.4 15.7l-4.8 12.6h9.5Z"/>
+  </symbol>
   <symbol id="adventure" viewBox="0 0 128 128">
     <rect width="128" height="128" rx="16" fill="#2b6cb0"/>
     <circle cx="64" cy="56" r="28" fill="#f6c453"/>

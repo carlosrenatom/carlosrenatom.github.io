@@ -66,8 +66,6 @@
   object-fit: contain;
 }
 
-#projects .project-mark-stage img { border-radius: 12px; }
-
 #projects .project-carousel.is-visible .project-mark-stage .project-mark {
   animation: project-mark-float 4.8s ease-in-out infinite;
 }

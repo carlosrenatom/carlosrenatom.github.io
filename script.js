@@ -67,9 +67,6 @@ const formatProjectNumber=(number)=>String(number).padStart(2,'0');
 const wrapProjectIndex=(index,total)=>(index+total)%total;
 
 function renderProjectMark(project){
-  if(project.mark==='acartoex'){
-    return '<img class="project-mark" src="assets/project-acartoex.ico" alt="" />';
-  }
   return `<svg class="project-mark" aria-hidden="true" focusable="false"><use href="assets/project-marks.svg#${project.mark}"></use></svg>`;
 }
 
