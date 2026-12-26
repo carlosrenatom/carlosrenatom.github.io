@@ -1,11 +1,11 @@
 const content = {
   pt: {
-    skip:'Pular para o conteúdo', nav:{about:'Sobre',projects:'Projetos',journey:'Jornada',skills:'Skills',contact:'Contato'},
-    hero:{availability:'Disponível para oportunidades',eyebrow:'01 — PORTFÓLIO / 2026',title:'Construindo experiências digitais <em>claras</em> e funcionais.',copy:'Sou Carlos Renato, desenvolvedor web e software. Transformo ideias e necessidades reais em interfaces e sistemas que fazem sentido para as pessoas.',projects:'Explorar projetos',email:'Vamos conversar',scroll:'Role para descobrir'},
-    about:{eyebrow:'SOBRE MIM',title:'Código com intenção.<br /><em>Aprendizado</em> em movimento.',caption:'Meu espaço de criação — onde ideias viram interfaces.',p1:'Sou desenvolvedor web e software, com experiência em interfaces, integrações com APIs e evolução de sistemas. Atualmente atuo na Izzyblue Sistemas e também desenvolvo projetos freelance.',p2:'Trago uma base que passa por suporte técnico, contato direto com usuários e desenvolvimento de produtos como o Ativio, uma plataforma para personal trainers, e a Acartoex. Gosto de transformar necessidades reais em soluções simples, responsivas e bem organizadas.',link:'Conheça minha jornada'},
-    projects:{eyebrow:'03 — PROJETOS SELECIONADOS',title:'Projetos',openSourceTitle:'Projetos Open Source',intro:'Projetos que transformam requisitos em experiências úteis, acessíveis e bem organizadas.',previous:'Anterior',next:'Próximo',show:'Mostrar projeto',access:'Acessar projeto',github:'Abrir no GitHub',site:'Visitar site'},
-    journey:{eyebrow:'JORNADA',title:'Em constante<br /><em>construção.</em>',linkedin:'Veja minha trajetória no LinkedIn'},skills:{eyebrow:'05 — FERRAMENTAS',title:'Tecnologia a serviço<br />da <em>experiência.</em>'},
-    contact:{eyebrow:'06 — CONTATO',title:'Vamos criar algo<br /><em>relevante?</em>',copy:'Aberto a oportunidades, colaborações e boas conversas.',copyEmail:'Copiar e-mail',copied:'E-mail copiado.'},footer:'Feito com intenção.',
+    skip:'Pular para o conteúdo', nav:{about:'Sobre',projects:'Projetos',journey:'Experiência',skills:'Tecnologias',contact:'Contato'},
+    hero:{availability:'Disponível para oportunidades',role:'Desenvolvedor web e software',copy:'Desenvolvo interfaces e integrações na Izzyblue Sistemas e crio produtos digitais para clientes como freelancer.',projects:'Ver projetos'},
+    about:{p1:'Comecei em suporte técnico, ouvindo usuários e investigando problemas. Hoje, essa experiência me ajuda a entender o que cada pessoa precisa ao usar um sistema.',p2:'Na Izzyblue Sistemas, desenvolvo interfaces web, integro APIs e mantenho sistemas internos. Nos projetos freelance, trabalho da primeira tela à integração com o banco de dados.'},
+    projects:{title:'Projetos em destaque',openSourceTitle:'Open source',access:'Visitar projeto',github:'GitHub',site:'Visitar site',test:'Testar demo',code:'Ver código'},
+    contact:{title:'Vamos conversar?',copyEmail:'Copiar e-mail',copied:'E-mail copiado.',top:'Voltar ao topo ↑'},
+    preview:{overview:'Visão geral',students:'Alunos ativos',workouts:'Treinos concluídos',schedule:'Agenda',training:'Treino A · Inferiores',today:'Hoje',service:'Gesso Acartonado',quote:'Solicitar orçamento'},
     projectsData:{
       closed:[
         {title:'Ativio',description:'Plataforma para personal trainers e alunos, com prescrição e acompanhamento de treinos, avaliações físicas, evolução e agendamento integrado ao Google Agenda.',tech:['Next.js','TypeScript','React Native','Expo','Node.js','Express','PostgreSQL','Prisma'],mark:'ativio',url:'https://ativio.netlify.app/'},
@@ -29,12 +29,12 @@ const content = {
     skillsData:[['IA aplicada','Engenharia de prompts, IA generativa, iteração e validação de respostas'],['Frontend','React, Next.js, TypeScript, Vite, Tailwind CSS'],['Backend e dados','Node.js, Express, Python, FastAPI, JWT, PostgreSQL, MySQL, Prisma e APIs REST'],['Mobile','React Native, Expo e TypeScript'],['Interfaces','HTML5, CSS3, JavaScript, responsividade e usabilidade'],['Sistemas','Manutenção, correção de bugs, demandas internas e Delphi'],['Produto e relatórios','Dashboards, formulários, Chart.js e geração de PDFs'],['Fluxo de trabalho','Git, GitHub, VS Code e colaboração com equipes']]
   },
   en: {
-    skip:'Skip to content', nav:{about:'About',projects:'Projects',journey:'Journey',skills:'Skills',contact:'Contact'},
-    hero:{availability:'Open to opportunities',eyebrow:'01 — PORTFOLIO / 2026',title:'Building <em>clear</em> and functional digital experiences.',copy:'I am Carlos Renato, a web and software developer. I turn ideas and real needs into interfaces and systems that make sense to people.',projects:'Explore projects',email:'Let’s talk',scroll:'Scroll to discover'},
-    about:{eyebrow:'ABOUT ME',title:'Code with intention.<br /><em>Learning</em> in motion.',caption:'My creative space — where ideas become interfaces.',p1:'I am a web and software developer with experience in interfaces, API integrations, and system evolution. I currently work at Izzyblue Sistemas while also building freelance projects.',p2:'My background combines technical support, direct contact with users, and products such as Ativio, a platform for personal trainers, and Acartoex. I enjoy turning real needs into simple, responsive, and well-organized solutions.',link:'Discover my journey'},
-    projects:{eyebrow:'03 — SELECTED PROJECTS',title:'Projects',openSourceTitle:'Open Source Projects',intro:'Projects that turn requirements into useful, accessible, and well-organized experiences.',previous:'Previous',next:'Next',show:'Show project',access:'Open project',github:'Open on GitHub',site:'Visit site'},
-    journey:{eyebrow:'JOURNEY',title:'Always under<br /><em>construction.</em>',linkedin:'See my career on LinkedIn'},skills:{eyebrow:'05 — TOOLS',title:'Technology serving<br />the <em>experience.</em>'},
-    contact:{eyebrow:'06 — CONTACT',title:'Shall we create<br />something <em>meaningful?</em>',copy:'Open to opportunities, collaborations, and good conversations.',copyEmail:'Copy email',copied:'Email copied.'},footer:'Made with intention.',
+    skip:'Skip to content', nav:{about:'About',projects:'Projects',journey:'Experience',skills:'Technologies',contact:'Contact'},
+    hero:{availability:'Open to opportunities',role:'Web and software developer',copy:'I build interfaces and API integrations at Izzyblue Sistemas and develop digital products for freelance clients.',projects:'View projects'},
+    about:{p1:'I started in technical support, listening to users and investigating issues. That experience helps me understand what people need from the software they use.',p2:'At Izzyblue Sistemas, I build web interfaces, integrate APIs and maintain internal systems. My freelance work spans everything from the first screen to database integration.'},
+    projects:{title:'Featured projects',openSourceTitle:'Open source',access:'Visit project',github:'GitHub',site:'Visit site',test:'Try demo',code:'View code'},
+    contact:{title:'Let’s talk',copyEmail:'Copy email',copied:'Email copied.',top:'Back to top ↑'},
+    preview:{overview:'Overview',students:'Active students',workouts:'Completed workouts',schedule:'Schedule',training:'Workout A · Lower body',today:'Today',service:'Drywall',quote:'Request a quote'},
     projectsData:{
       closed:[
         {title:'Ativio',description:'A platform for personal trainers and students, with workout programming and tracking, physical assessments, progress monitoring, and scheduling integrated with Google Calendar.',tech:['Next.js','TypeScript','React Native','Expo','Node.js','Express','PostgreSQL','Prisma'],mark:'ativio',url:'https://ativio.netlify.app/'},
@@ -59,10 +59,6 @@ const content = {
   }
 };
 
-const languageButton=document.querySelector('.language-toggle');
-let language=localStorage.getItem('portfolio-language')||'pt';
-const projectGroups=document.querySelectorAll('[data-project-group]');
-const projectSelections={closed:0,openSource:0};
 const demoUrls={
   library:'https://cr-biblioteca-api.netlify.app/',
   clinic:'https://cr-gestao-clinica.netlify.app/',
@@ -74,86 +70,132 @@ const demoUrls={
   adventure:'https://cr-aventura-2d.netlify.app/',
   todo:'https://cr-todo-lens.netlify.app/',
 };
-const formatProjectNumber=(number)=>String(number).padStart(2,'0');
-const wrapProjectIndex=(index,total)=>(index+total)%total;
 
-function renderProjectMark(project){
-  return `<svg class="project-mark" aria-hidden="true" focusable="false"><use href="assets/project-marks.svg#${project.mark}"></use></svg>`;
-}
+const languageButton = document.querySelector('.language-toggle');
+const menuButton = document.querySelector('.menu-toggle');
+const navigation = document.getElementById('navigation');
+const emailButton = document.querySelector('.email-copy');
+const feedback = document.querySelector('.email-feedback');
+let language = localStorage.getItem('portfolio-language') === 'en' ? 'en' : 'pt';
 
-function renderProjectGroup(group,data,direction=0){
-  const key=group.dataset.projectGroup;
-  const projects=data.projectsData[key];
-  const labels=data.projects;
-  const index=projectSelections[key];
-  const project=projects[index];
-  const feature=group.querySelector('.project-feature');
-  const demo=demoUrls[project.mark];
-  const site=demo?(language==='en'?demo+'?en':demo):project.siteUrl;
-  const linkLabel=key==='closed'?labels.access:project.mark==='lab'?labels.github:language==='pt'?'Ver código':'View code';
-  const testLabel=language==='pt'?'Testar demo':'Try demo';
-
-  feature.innerHTML=`
-    <div class="project-feature-content">
-      <span class="project-index">${formatProjectNumber(index+1)} / ${formatProjectNumber(projects.length)}</span>
-      <div class="project-mark-stage" aria-hidden="true">${renderProjectMark(project)}</div>
-      <h3>${project.title}</h3>
-      <p>${project.description}</p>
-      <div class="project-links">
-      ${site?`<a class="button button-primary" href="${site}" target="_blank" rel="noreferrer">${demo?testLabel:labels.site} <span aria-hidden="true">↗</span></a>`:''}
-      <a class="button ${site?'':'button-primary'}" href="${project.url}" target="_blank" rel="noreferrer">${linkLabel} <span aria-hidden="true">↗</span></a>
+function productPreview(mark, labels) {
+  if (mark === 'ativio') {
+    return `
+      <div class="preview ativio" aria-hidden="true">
+        <div class="dashboard">
+          <div class="dashboard-nav">
+            <img src="assets/ativio.svg" alt="" />
+            <span>${labels.overview}</span>
+            <span>${labels.schedule}</span>
+          </div>
+          <div class="dashboard-main">
+            <strong>${labels.overview}</strong>
+            <div class="metrics">
+              <div>${labels.students}<b>24</b></div>
+              <div>${labels.workouts}<b>42</b></div>
+            </div>
+            <div class="training">
+              <span>MC</span><div>Marina Costa<small>${labels.training}</small></div><small>${labels.today} ✓</small>
+            </div>
+          </div>
+        </div>
+      </div>`;
+  }
+  return `
+    <div class="preview acartoex" aria-hidden="true">
+      <div class="company">
+        <b>Acartoex</b>
+        <span>${labels.service}</span>
+        <span class="quote">${labels.quote} ↗</span>
       </div>
     </div>`;
-
-  if(direction && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    feature.querySelector('.project-feature-content').animate(
-      [{opacity:0,transform:`translateX(${direction*18}px)`},{opacity:1,transform:'translateX(0)'}],
-      {duration:320,easing:'cubic-bezier(.22,.61,.36,1)'}
-    );
-  }
-
-  group.querySelectorAll('[data-project-step]').forEach((button)=>{
-    const step=Number(button.dataset.projectStep);
-    const neighbor=projects[wrapProjectIndex(index+step,projects.length)];
-    button.querySelector('.project-neighbor-title').textContent=neighbor.title;
-    button.setAttribute('aria-label',`${step<0?labels.previous:labels.next} — ${neighbor.title}`);
-  });
-
-  const thumbnails=group.querySelector('.project-thumbnails');
-  if(!thumbnails.children.length){
-    thumbnails.innerHTML=projects.map((item,position)=>`
-      <button class="project-thumbnail" type="button" data-project-index="${position}" aria-controls="${feature.id}">
-        <span class="project-thumbnail-mark" aria-hidden="true">${renderProjectMark(item)}</span>
-        <span class="project-index">${formatProjectNumber(position+1)}</span>
-      </button>`).join('');
-  }
-  Array.from(thumbnails.children).forEach((button,position)=>{
-    const title=projects[position].title;
-    button.setAttribute('aria-label',`${labels.show} ${formatProjectNumber(position+1)} — ${title}`);
-    button.title=title;
-    if(position===index) button.setAttribute('aria-current','true');
-    else button.removeAttribute('aria-current');
-  });
 }
 
-projectGroups.forEach((group)=>{
-  group.addEventListener('click',(event)=>{
-    const button=event.target.closest('button[data-project-step],button[data-project-index]');
-    if(!button) return;
-    const key=group.dataset.projectGroup;
-    const data=content[language];
-    const index=projectSelections[key];
-    const nextIndex=button.hasAttribute('data-project-index')
-      ?Number(button.dataset.projectIndex)
-      :wrapProjectIndex(index+Number(button.dataset.projectStep),data.projectsData[key].length);
-    if(nextIndex===index) return;
-    projectSelections[key]=nextIndex;
-    const direction=Number(button.dataset.projectStep)||Math.sign(nextIndex-index);
-    renderProjectGroup(group,data,direction);
-  });
-});
+function renderProjects(data) {
+  const {closed, openSource} = data.projectsData;
+  const labels = data.projects;
+  document.getElementById('project-list').innerHTML = closed.map(project => `
+    <article>
+      <a class="feature-link" href="${project.url}" aria-label="${labels.access} · ${project.title}" target="_blank" rel="noreferrer">
+        ${productPreview(project.mark, data.preview)}
+        <h3>${project.title} <span aria-hidden="true">↗</span></h3>
+      </a>
+      <p>${project.description}</p>
+      <small>${project.tech.join(' · ')}</small>
+    </article>`).join('');
 
-const setLanguage=(lang)=>{language=lang;localStorage.setItem('portfolio-language',lang);document.documentElement.lang=lang==='pt'?'pt-BR':'en';const data=content[lang];document.querySelectorAll('[data-i18n]').forEach((el)=>{const value=el.dataset.i18n.split('.').reduce((obj,key)=>obj[key],data);el.textContent=value});document.querySelectorAll('[data-i18n-html]').forEach((el)=>{const value=el.dataset.i18nHtml.split('.').reduce((obj,key)=>obj[key],data);el.innerHTML=value});languageButton.querySelectorAll('span').forEach((el)=>el.classList.toggle('active',el.textContent.toLowerCase()===lang));languageButton.setAttribute('aria-label',lang==='pt'?'Mudar idioma para inglês':'Change language to Portuguese');renderCollections(data)};
-function renderCollections(data){projectGroups.forEach((group)=>renderProjectGroup(group,data));document.getElementById('timeline').innerHTML=data.timeline.map(([date,title,description])=>`<li class="reveal"><time>${date}</time><h3>${title}</h3><p>${description}</p></li>`).join('');document.getElementById('skill-grid').innerHTML=data.skillsData.map(([title,items])=>`<article class="skill-group reveal"><h3>${title}</h3><p>${items}</p></article>`).join('');observeReveals()}
-function observeReveals(){const observer=new IntersectionObserver((entries)=>entries.forEach((entry)=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal:not(.is-visible)').forEach((el)=>observer.observe(el))}
-languageButton.addEventListener('click',()=>setLanguage(language==='pt'?'en':'pt'));document.getElementById('year').textContent=new Date().getFullYear();setLanguage(language);observeReveals();const emailCopyButton=document.querySelector('.email-copy');const emailFeedback=document.querySelector('.email-feedback');emailCopyButton.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(emailCopyButton.dataset.email);emailFeedback.textContent=content[language].contact.copied}catch{emailFeedback.textContent=emailCopyButton.dataset.email}});
+  document.getElementById('open-source-list').innerHTML = openSource.map(project => {
+    const demo = demoUrls[project.mark];
+    const site = demo ? demo + (language === 'en' ? '?en' : '') : project.siteUrl;
+    const sourceLabel = project.mark === 'lab' ? labels.github : labels.code;
+    return `
+      <article class="project-row">
+        <div class="project-info">
+          <svg aria-hidden="true" focusable="false"><use href="assets/project-marks.svg#${project.mark}"></use></svg>
+          <div>
+            <h3>${project.title}</h3>
+            <p>${project.description}</p>
+            <small>${project.tech.join(' · ')}</small>
+          </div>
+        </div>
+        <div class="project-links">
+          ${site ? `<a href="${site}" target="_blank" rel="noreferrer">${demo ? labels.test : labels.site} <span aria-hidden="true">↗</span></a>` : ''}
+          <a href="${project.url}" target="_blank" rel="noreferrer">${sourceLabel} <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>`;
+  }).join('');
+}
+
+function setLanguage(lang) {
+  language = lang;
+  localStorage.setItem('portfolio-language', lang);
+  document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+  document.title = 'Carlos Renato — ' + content[lang].hero.role;
+  const data = content[lang];
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    el.textContent = el.dataset.i18n.split('.').reduce((obj, key) => obj[key], data);
+  });
+  languageButton.querySelectorAll('span').forEach(el => {
+    el.classList.toggle('active', el.textContent.toLowerCase() === lang);
+  });
+  languageButton.setAttribute('aria-label', lang === 'pt' ? 'Mudar idioma para inglês' : 'Change language to Portuguese');
+  navigation.setAttribute('aria-label', lang === 'pt' ? 'Navegação principal' : 'Main navigation');
+  feedback.textContent = '';
+  renderProjects(data);
+  document.getElementById('timeline').innerHTML = data.timeline.map(([date, title, description]) => `
+    <li><time>${date}</time><div><h3>${title}</h3><p>${description}</p></div></li>`).join('');
+  document.getElementById('skill-grid').innerHTML = data.skillsData.map(([title, items]) => `
+    <article><h3>${title}</h3><p>${items}</p></article>`).join('');
+}
+
+function toggleMenu(open) {
+  menuButton.setAttribute('aria-expanded', open);
+  navigation.classList.toggle('open', open);
+}
+
+menuButton.addEventListener('click', () => {
+  const open = !navigation.classList.contains('open');
+  toggleMenu(open);
+  if (open) navigation.querySelector('a').focus();
+});
+document.addEventListener('click', event => {
+  if (!menuButton.contains(event.target)) toggleMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && navigation.classList.contains('open')) {
+    toggleMenu(false);
+    menuButton.focus();
+  }
+});
+languageButton.addEventListener('click', () => setLanguage(language === 'pt' ? 'en' : 'pt'));
+emailButton.addEventListener('click', async () => {
+  const email = document.querySelector('.contact-email').href.slice('mailto:'.length);
+  try {
+    await navigator.clipboard.writeText(email);
+    feedback.textContent = content[language].contact.copied;
+  } catch {
+    feedback.textContent = email;
+  }
+});
+document.getElementById('year').textContent = new Date().getFullYear();
+setLanguage(language);

@@ -4,111 +4,92 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Portfólio de Carlos Renato, desenvolvedor web e software." />
-    <meta name="theme-color" content="#0b0d10" />
+    <meta name="theme-color" content="#f7f7f4" />
     <title>Carlos Renato — Desenvolvedor</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="overrides.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=editorial" />
+    <script src="script.js?v=editorial" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
-    <div class="page-noise" aria-hidden="true"></div>
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="Carlos Renato, início">CR<span class="brand-dot">.</span></a>
-      <nav class="desktop-nav" aria-label="Navegação principal">
-        <a href="#about" data-i18n="nav.about">Sobre</a>
+    <header class="site-header wrap" id="home">
+      <a class="brand" href="#home" aria-label="Carlos Renato">CR<span>.</span></a>
+      <nav id="navigation" aria-label="Navegação principal">
         <a href="#projects" data-i18n="nav.projects">Projetos</a>
-        <a href="#journey" data-i18n="nav.journey">Jornada</a>
-        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#about" data-i18n="nav.about">Sobre</a>
+        <a href="#journey" data-i18n="nav.journey">Experiência</a>
+        <a href="#skills" data-i18n="nav.skills">Tecnologias</a>
       </nav>
       <div class="header-actions">
-        <button class="language-toggle" type="button" aria-label="Change language"><span>PT</span><span class="toggle-divider">/</span><span>EN</span></button>
-        <a class="contact-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=crportelamoreira@gmail.com&amp;su=Contato%20pelo%20portf%C3%B3lio" target="_blank" rel="noreferrer"><span data-i18n="nav.contact">Contato</span><span aria-hidden="true">↗</span></a>
+        <button class="language-toggle" type="button" aria-label="Change language"><span>PT</span> / <span>EN</span></button>
+        <a class="contact-link" href="#contact"><span data-i18n="nav.contact">Contato</span> <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero section" id="home" aria-labelledby="hero-title">
-        <div class="hero-meta reveal"><span class="status-dot"></span><span data-i18n="hero.availability">Disponível para oportunidades</span></div>
-        <div class="monogram" aria-hidden="true">CR</div>
-        <div class="hero-content reveal">
-          <p class="eyebrow" data-i18n="hero.eyebrow">01 — PORTFÓLIO / 2026</p>
-          <h1 id="hero-title" data-i18n-html="hero.title">Construindo experiências digitais <em>claras</em> e funcionais.</h1>
-          <p class="hero-copy" data-i18n="hero.copy">Sou Carlos Renato, desenvolvedor web e software. Transformo ideias e necessidades reais em interfaces e sistemas que fazem sentido para as pessoas.</p>
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="availability" data-i18n="hero.availability">Disponível para oportunidades</p>
+          <h1 id="hero-title"><span>Carlos</span> <span>Renato<span class="dot">.</span></span></h1>
+          <p class="role" data-i18n="hero.role">Desenvolvedor web e software</p>
+          <p class="hero-copy" data-i18n="hero.copy">Desenvolvo interfaces e integrações na Izzyblue Sistemas e crio produtos digitais para clientes como freelancer.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects"><span data-i18n="hero.projects">Explorar projetos</span><span aria-hidden="true">↓</span></a>
-            <a class="button button-text" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=crportelamoreira@gmail.com&amp;su=Contato%20pelo%20portf%C3%B3lio" target="_blank" rel="noreferrer"><span data-i18n="hero.email">Vamos conversar</span><span aria-hidden="true">↗</span></a>
+            <a class="primary" href="#projects"><span data-i18n="hero.projects">Ver projetos</span> <span aria-hidden="true">↓</span></a>
+            <a href="https://github.com/carlosrenatom" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <a class="scroll-cue" href="#about"><span data-i18n="hero.scroll">Role para descobrir</span><span aria-hidden="true">↓</span></a>
+        <img class="artwork" src="assets/forma.webp" width="1254" height="1254" fetchpriority="high" alt="" />
       </section>
 
-      <section class="section about-section" id="about" aria-labelledby="about-title">
-        <div class="section-number reveal">02</div>
-        <div class="section-heading reveal"><p class="eyebrow" data-i18n="about.eyebrow">SOBRE MIM</p><h2 id="about-title" data-i18n-html="about.title">Código com intenção.<br /><em>Aprendizado</em> em movimento.</h2></div>
-        <div class="about-grid">
-          <figure class="portrait reveal"><img src="assets/carlos-renato-workspace.png" alt="Carlos Renato em seu espaço de trabalho com dois monitores" /><figcaption data-i18n="about.caption">Meu espaço de criação — onde ideias viram interfaces.</figcaption></figure>
-          <div class="about-copy reveal"><p data-i18n="about.p1">Estou construindo minha jornada em desenvolvimento web com curiosidade, prática e atenção às pessoas que usam o produto.</p><p data-i18n="about.p2">Gosto de partir de problemas do mundo real e organizar soluções simples, úteis e visualmente consistentes. Cada projeto é uma oportunidade de aprender um pouco mais sobre produto, código e colaboração.</p><a class="inline-link" href="#journey"><span data-i18n="about.link">Conheça minha jornada</span><span aria-hidden="true">→</span></a></div>
+      <section class="wrap section" id="projects" aria-labelledby="projects-title">
+        <div class="section-top">
+          <h2 id="projects-title" data-i18n="projects.title">Projetos em destaque</h2>
+          <a class="inline-link" href="#open-source-title"><span data-i18n="projects.openSourceTitle">Open source</span> <span aria-hidden="true">↓</span></a>
         </div>
-      </section>
-
-      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-top reveal"><div><p class="eyebrow" data-i18n="projects.eyebrow">03 — PROJETOS SELECIONADOS</p><h2 id="projects-title" data-i18n="projects.title">Projetos</h2></div><p class="section-intro" data-i18n="projects.intro">Projetos que transformam requisitos em experiências úteis, acessíveis e bem organizadas.</p></div>
-        <div class="project-list project-carousel reveal" id="project-list" data-project-group="closed" role="group" aria-labelledby="projects-title">
-          <article class="project-feature" id="closed-feature" aria-live="polite" aria-atomic="true"></article>
-          <button class="project-neighbor project-previous" type="button" data-project-step="-1" aria-controls="closed-feature">
-            <span class="project-direction"><span aria-hidden="true">←</span> <span data-i18n="projects.previous">Anterior</span></span>
-            <span class="project-neighbor-title"></span>
-          </button>
-          <button class="project-neighbor project-next" type="button" data-project-step="1" aria-controls="closed-feature">
-            <span class="project-direction"><span data-i18n="projects.next">Próximo</span> <span aria-hidden="true">→</span></span>
-            <span class="project-neighbor-title"></span>
-          </button>
-          <div class="project-thumbnails"></div>
-        </div>
-
-        <section class="project-division" aria-labelledby="open-source-title">
-          <div class="section-top reveal"><h2 id="open-source-title" data-i18n="projects.openSourceTitle">Projetos Open Source</h2></div>
-          <div class="project-list project-carousel reveal" id="open-source-list" data-project-group="openSource" role="group" aria-labelledby="open-source-title">
-            <article class="project-feature" id="open-source-feature" aria-live="polite" aria-atomic="true"></article>
-            <button class="project-neighbor project-previous" type="button" data-project-step="-1" aria-controls="open-source-feature">
-              <span class="project-direction"><span aria-hidden="true">←</span> <span data-i18n="projects.previous">Anterior</span></span>
-              <span class="project-neighbor-title"></span>
-            </button>
-            <button class="project-neighbor project-next" type="button" data-project-step="1" aria-controls="open-source-feature">
-              <span class="project-direction"><span data-i18n="projects.next">Próximo</span> <span aria-hidden="true">→</span></span>
-              <span class="project-neighbor-title"></span>
-            </button>
-            <div class="project-thumbnails"></div>
-          </div>
+        <div id="project-list" class="featured"></div>
+        <section class="open-source" aria-labelledby="open-source-title">
+          <h2 id="open-source-title" data-i18n="projects.openSourceTitle">Open source</h2>
+          <div id="open-source-list"></div>
         </section>
       </section>
 
-      <section class="section journey-section" id="journey" aria-labelledby="journey-title">
-        <div class="section-number reveal">04</div>
-        <div class="section-heading reveal"><p class="eyebrow" data-i18n="journey.eyebrow">JORNADA</p><h2 id="journey-title" data-i18n-html="journey.title">Em constante<br /><em>construção.</em></h2></div>
-        <ol class="timeline" id="timeline"></ol>
-        <div class="journey-profile reveal"><a class="inline-link" href="https://www.linkedin.com/in/carlosrenatom/" target="_blank" rel="noreferrer"><span data-i18n="journey.linkedin">Veja minha trajetória no LinkedIn</span><span aria-hidden="true">↗</span></a></div>
+      <section class="wrap section split" id="about" aria-labelledby="about-title">
+        <h2 id="about-title" data-i18n="nav.about">Sobre</h2>
+        <div class="about-copy">
+          <p data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+          <a class="inline-link" href="https://www.linkedin.com/in/carlosrenatom/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
       </section>
-
-      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
-        <div class="section-top reveal"><div><p class="eyebrow" data-i18n="skills.eyebrow">05 — FERRAMENTAS</p><h2 id="skills-title" data-i18n-html="skills.title">Tecnologia a serviço<br />da <em>experiência.</em></h2></div></div>
-        <div class="skill-grid" id="skill-grid"></div>
+      <section class="wrap section split" id="journey" aria-labelledby="journey-title">
+        <h2 id="journey-title" data-i18n="nav.journey">Experiência</h2>
+        <ol id="timeline"></ol>
+      </section>
+      <section class="wrap section split" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title" data-i18n="nav.skills">Tecnologias</h2>
+        <div id="skill-grid"></div>
       </section>
 
       <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <p class="eyebrow reveal" data-i18n="contact.eyebrow">06 — CONTATO</p>
-        <h2 id="contact-title" class="reveal" data-i18n-html="contact.title">Vamos criar algo<br /><em>relevante?</em></h2>
-        <a class="contact-email reveal" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=crportelamoreira@gmail.com&amp;su=Contato%20pelo%20portf%C3%B3lio" target="_blank" rel="noreferrer">crportelamoreira@gmail.com <span aria-hidden="true">↗</span></a>
-        <button class="email-copy reveal" type="button" data-email="crportelamoreira@gmail.com" data-i18n="contact.copyEmail">Copiar e-mail</button>
-        <p class="email-feedback" aria-live="polite"></p>
-        <div class="contact-bottom reveal"><p data-i18n="contact.copy">Aberto a oportunidades, colaborações e boas conversas.</p><a href="https://github.com/carlosrenatom" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+        <div class="wrap">
+          <h2 id="contact-title" data-i18n="contact.title">Vamos conversar?</h2>
+          <div class="email-row">
+            <a class="contact-email" href="mailto:crportelamoreira@gmail.com">crportelamoreira@gmail.com <span aria-hidden="true">↗</span></a>
+            <button class="email-copy" type="button" data-i18n="contact.copyEmail">Copiar e-mail</button>
+          </div>
+          <p class="email-feedback" role="status"></p>
+          <footer>
+            <span>© <span id="year"></span> Carlos Renato</span>
+            <a href="https://github.com/carlosrenatom" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/carlosrenatom/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="#home" data-i18n="contact.top">Voltar ao topo ↑</a>
+          </footer>
+        </div>
       </section>
     </main>
-    <footer><span>© <span id="year"></span> Carlos Renato</span><span data-i18n="footer">Feito com intenção.</span></footer>
-    <script src="script.js?v=2674318"></script>
   </body>
 </html>
