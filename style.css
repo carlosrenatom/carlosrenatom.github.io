@@ -82,10 +82,10 @@ h1 > span + span { animation-delay: .09s; }
 }
 .role { font-size: clamp(1.45rem, 2.1vw, 2.2rem); font-weight: 600; line-height: 1.3; letter-spacing: -.04em; }
 .hero-copy { color: var(--muted); max-width: 45ch; font-size: clamp(1rem, 1.24vw, 1.15rem); margin-top: 1rem; }
-.hero-actions { gap: 2rem; margin-top: 1.85rem; font-weight: 700; }
+.hero-actions { flex-wrap: wrap; gap: .75rem 2rem; margin-top: 1.85rem; font-weight: 700; white-space: nowrap; }
 .primary { min-height: 54px; padding-inline: 1.7rem; background: var(--blue); color: white; }
 .primary:hover { color: white; background: #092cae; }
-.primary span:last-child, .contact-link span:last-child, .hero-actions a:last-child span { font-size: 1.25em; }
+.primary span:last-child, .contact-link span:last-child, .hero-actions a:not(.primary) span { font-size: 1.25em; }
 .artwork {
   width: 100%;
   height: auto;
@@ -232,8 +232,8 @@ footer > span { margin-right: auto; color: #d5d6d1; }
   h1 { font-size: clamp(4.4rem, 19vw, 7rem); margin-top: .38em; margin-bottom: .38em; }
   .artwork { grid-area: 1 / 1; width: 31%; align-self: start; justify-self: end; margin-top: 1.9rem; margin-right: -1%; transform: rotate(-12deg); }
   .hero-copy { max-width: 42ch; }
-  .hero-actions { gap: 1.4rem; font-size: .95rem; white-space: nowrap; }
-  .primary { min-height: 49px; padding-inline: 1.3rem; }
+  .hero-actions { column-gap: clamp(.5rem, 3vw, 1.4rem); font-size: .95rem; }
+  .primary { min-height: 49px; padding-inline: 1rem; gap: .6rem; }
   .section-top { align-items: flex-start; flex-direction: column; gap: .7rem; margin-bottom: 1.6rem; }
   .featured, #skill-grid { grid-template-columns: 1fr; }
   .featured { gap: 2.75rem; }
@@ -251,8 +251,9 @@ footer > span { margin-right: auto; color: #d5d6d1; }
   .header-actions { gap: .55rem; }
   .contact-link { padding-inline: .8rem; }
   .artwork { width: 26%; margin-top: 2.25rem; }
-  .hero-actions { gap: 1rem; font-size: .88rem; }
-  .primary { padding-inline: 1rem; gap: .7rem; }
+  .hero-actions { font-size: .84rem; }
+  .primary { padding-inline: .7rem; gap: .4rem; }
+  .hero-actions a:not(.primary) span { display: none; }
   .project-links { padding-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
