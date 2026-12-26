@@ -63,6 +63,17 @@ const languageButton=document.querySelector('.language-toggle');
 let language=localStorage.getItem('portfolio-language')||'pt';
 const projectGroups=document.querySelectorAll('[data-project-group]');
 const projectSelections={closed:0,openSource:0};
+const demoUrls={
+  library:'https://cr-biblioteca-api.netlify.app/',
+  clinic:'https://cr-gestao-clinica.netlify.app/',
+  kanban:'https://cr-kanban-equipe.netlify.app/',
+  explorations:'https://cr-exploracoes-interativas.netlify.app/',
+  finance:'https://cr-financas-pessoais.netlify.app/',
+  dashboard:'https://cr-dashboard-vendas.netlify.app/',
+  chatbot:'https://cr-chatbot-atendimento.netlify.app/',
+  adventure:'https://cr-aventura-2d.netlify.app/',
+  todo:'https://cr-todo-lens.netlify.app/',
+};
 const formatProjectNumber=(number)=>String(number).padStart(2,'0');
 const wrapProjectIndex=(index,total)=>(index+total)%total;
 
@@ -77,7 +88,10 @@ function renderProjectGroup(group,data,direction=0){
   const index=projectSelections[key];
   const project=projects[index];
   const feature=group.querySelector('.project-feature');
-  const linkLabel=key==='closed'?labels.access:labels.github;
+  const demo=demoUrls[project.mark];
+  const site=demo?(language==='en'?demo+'?en':demo):project.siteUrl;
+  const linkLabel=key==='closed'?labels.access:project.mark==='lab'?labels.github:language==='pt'?'Ver código':'View code';
+  const testLabel=language==='pt'?'Testar demo':'Try demo';
 
   feature.innerHTML=`
     <div class="project-feature-content">
@@ -86,8 +100,8 @@ function renderProjectGroup(group,data,direction=0){
       <h3>${project.title}</h3>
       <p>${project.description}</p>
       <div class="project-links">
-      <a class="button button-primary" href="${project.url}" target="_blank" rel="noreferrer">${linkLabel} <span aria-hidden="true">↗</span></a>
-      ${project.siteUrl?`<a class="button" href="${project.siteUrl}" target="_blank" rel="noreferrer">${labels.site} <span aria-hidden="true">↗</span></a>`:''}
+      ${site?`<a class="button button-primary" href="${site}" target="_blank" rel="noreferrer">${demo?testLabel:labels.site} <span aria-hidden="true">↗</span></a>`:''}
+      <a class="button ${site?'':'button-primary'}" href="${project.url}" target="_blank" rel="noreferrer">${linkLabel} <span aria-hidden="true">↗</span></a>
       </div>
     </div>`;
 
