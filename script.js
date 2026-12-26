@@ -12,6 +12,7 @@ const content = {
         {title:'Acartoex',description:'Site institucional e plataforma de gestão para uma empresa de drywall e gesso acartonado, com áreas técnica e administrativa.',tech:['React','TypeScript','FastAPI','MySQL'],mark:'acartoex',url:'https://acartoex.com.br/'}
       ],
       openSource:[
+        {title:'Lite Launcher',description:'Tela inicial em português para Android TV e TV Box, com navegação pelo controle remoto e favoritos. A demonstração inclui o download do APK.',tech:['Android','Java'],mark:'lite',url:'https://github.com/carlosrenatom/lite-launcher'},
         {title:'API de Biblioteca',description:'API REST para livros, autores, usuários e empréstimos, com autenticação, validação de disponibilidade e multa por atraso.',tech:['FastAPI','Python','JWT'],mark:'library',url:'https://github.com/carlosrenatom/01-fastapi-biblioteca-api'},
         {title:'Gestão de Clínica',description:'Pacientes, médicos, especialidades e agendamentos com validação de conflitos de horário, painel web e API.',tech:['Django','DRF','Bootstrap'],mark:'clinic',url:'https://github.com/carlosrenatom/02-django-clinica-gestao'},
         {title:'Kanban em Equipe',description:'Quadro Kanban com projetos e tarefas, arrastar e soltar, filtros por prioridade e atualizações em tempo real.',tech:['PocketBase','Realtime'],mark:'kanban',url:'https://github.com/carlosrenatom/03-pocketbase-kanban'},
@@ -41,6 +42,7 @@ const content = {
         {title:'Acartoex',description:'An institutional website and management platform for a drywall and gypsum board company, with technical and administrative areas.',tech:['React','TypeScript','FastAPI','MySQL'],mark:'acartoex',url:'https://acartoex.com.br/'}
       ],
       openSource:[
+        {title:'Lite Launcher',description:'A Portuguese home screen for Android TV and TV boxes, with remote control navigation and favorites. The demo includes an APK download.',tech:['Android','Java'],mark:'lite',url:'https://github.com/carlosrenatom/lite-launcher'},
         {title:'Library API',description:'REST API for books, authors, users, and loans, with authentication, availability validation, and overdue fines.',tech:['FastAPI','Python','JWT'],mark:'library',url:'https://github.com/carlosrenatom/01-fastapi-biblioteca-api'},
         {title:'Clinic Management',description:'Patients, doctors, specialties, and appointments with scheduling conflict validation, a web dashboard, and an API.',tech:['Django','DRF','Bootstrap'],mark:'clinic',url:'https://github.com/carlosrenatom/02-django-clinica-gestao'},
         {title:'Team Kanban',description:'Kanban board with projects and tasks, drag and drop, priority filters, and real-time updates.',tech:['PocketBase','Realtime'],mark:'kanban',url:'https://github.com/carlosrenatom/03-pocketbase-kanban'},
@@ -60,6 +62,7 @@ const content = {
 };
 
 const demoUrls={
+  lite:'https://carlosrenatom.github.io/lite-launcher/',
   library:'https://cr-biblioteca-api.netlify.app/',
   clinic:'https://cr-gestao-clinica.netlify.app/',
   kanban:'https://cr-kanban-equipe.netlify.app/',
