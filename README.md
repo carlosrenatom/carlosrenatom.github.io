@@ -1,6 +1,6 @@
 # Portfólio — Carlos Renato
 
-Site estático bilíngue (PT/EN), feito com HTML, CSS e JavaScript.
+Site estático bilíngue (PT/EN), feito com React e Vite, HTML, CSS e JavaScript.
 
 ## Atualização de conteúdo
 
