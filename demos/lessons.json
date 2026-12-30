@@ -1,0 +1,132 @@
+[
+  {
+    "title": "Frações na prática",
+    "steps": [
+      [
+        "O que é uma fração?",
+        "Uma fração representa parte de um todo. Em 1/2, o 1 é o numerador e o 2 é o denominador.",
+        {
+          "tipo": "multipla_escolha",
+          "pergunta": "Em 3/4, qual número é o denominador?",
+          "opcoes": [
+            "3",
+            "4",
+            "7"
+          ],
+          "resposta_certa": "4",
+          "dica": "O denominador fica embaixo da fração.",
+          "feedback_acerto": "Isso! O denominador é o 4.",
+          "feedback_erro": "Quase! Lembre: o número de baixo é o denominador."
+        }
+      ],
+      [
+        "Metade de uma pizza",
+        "Se uma pizza tem 8 fatias e você come 4, comeu 4/8, que é o mesmo que 1/2.",
+        {
+          "tipo": "numerica",
+          "pergunta": "Quantas fatias são a metade de 8?",
+          "opcoes": [],
+          "resposta_certa": "4",
+          "dica": "Divida 8 por 2.",
+          "feedback_acerto": "Exato, metade de 8 é 4.",
+          "feedback_erro": "Tente dividir 8 em duas partes iguais."
+        }
+      ],
+      [
+        "Somando frações",
+        "Para somar frações com o mesmo denominador, some só os numeradores: 1/5 + 2/5 = 3/5.",
+        {
+          "tipo": "multipla_escolha",
+          "pergunta": "Quanto é 1/5 + 2/5?",
+          "opcoes": [
+            "3/5",
+            "3/10",
+            "2/5"
+          ],
+          "resposta_certa": "3/5",
+          "dica": "O denominador não muda quando ele já é igual.",
+          "feedback_acerto": "Perfeito!",
+          "feedback_erro": "Some só os numeradores e mantenha o denominador."
+        }
+      ],
+      [
+        "Frações no dia a dia",
+        "Receitas, medidas e descontos usam frações o tempo todo. Você já sabe o essencial — pratique!",
+        {
+          "tipo": "texto",
+          "pergunta": "Escreva um exemplo de fração que você usa no dia a dia (qualquer resposta com '/' vale).",
+          "opcoes": [],
+          "resposta_certa": "1/2",
+          "dica": "Pense em metade de alguma coisa, como 1/2 litro de leite.",
+          "feedback_acerto": "Ótimo exemplo! Exploração concluída.",
+          "feedback_erro": "Escreva uma fração, como 1/2."
+        }
+      ]
+    ]
+  },
+  {
+    "title": "Introdução à lógica de programação",
+    "steps": [
+      [
+        "O que é um algoritmo?",
+        "Um algoritmo é uma sequência de passos para resolver um problema — como uma receita de bolo.",
+        {
+          "tipo": "multipla_escolha",
+          "pergunta": "Qual destas é a melhor definição de algoritmo?",
+          "opcoes": [
+            "Uma linguagem de programação",
+            "Uma sequência de passos para resolver um problema",
+            "Um tipo de computador"
+          ],
+          "resposta_certa": "Uma sequência de passos para resolver um problema",
+          "dica": "Pense em uma receita: passo 1, passo 2...",
+          "feedback_acerto": "Exato!",
+          "feedback_erro": "Lembre da comparação com a receita."
+        }
+      ],
+      [
+        "Variáveis",
+        "Uma variável guarda um valor que pode mudar, como uma caixa com etiqueta: idade = 15.",
+        {
+          "tipo": "texto",
+          "pergunta": "Qual palavra usamos para algo que guarda um valor no programa?",
+          "opcoes": [],
+          "resposta_certa": "variável",
+          "dica": "Começa com 'v' e rima com 'amável'.",
+          "feedback_acerto": "Isso mesmo!",
+          "feedback_erro": "É a 'caixa com etiqueta' do exemplo."
+        }
+      ],
+      [
+        "Decisões: se / senão",
+        "Um programa decide com condições: se chover, leve guarda-chuva; senão, leve óculos de sol.",
+        {
+          "tipo": "multipla_escolha",
+          "pergunta": "Se a condição for falsa, o que acontece?",
+          "opcoes": [
+            "O programa para",
+            "Executa o caminho do 'senão'",
+            "Nada acontece"
+          ],
+          "resposta_certa": "Executa o caminho do 'senão'",
+          "dica": "O 'senão' é o plano B.",
+          "feedback_acerto": "Perfeito!",
+          "feedback_erro": "Pense no plano B da decisão."
+        }
+      ],
+      [
+        "Seu primeiro passo",
+        "Você já conhece algoritmo, variável e decisão. Agora é praticar escrevendo seus próprios passos.",
+        {
+          "tipo": "numerica",
+          "pergunta": "Quantos passos tem o algoritmo 'acordar, escovar os dentes, tomar café'?",
+          "opcoes": [],
+          "resposta_certa": "3",
+          "dica": "Conte os itens separados por vírgula.",
+          "feedback_acerto": "Parabéns! Exploração concluída.",
+          "feedback_erro": "Conte cada ação da lista."
+        }
+      ]
+    ]
+  }
+]

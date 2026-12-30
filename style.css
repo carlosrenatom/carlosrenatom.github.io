@@ -173,9 +173,9 @@ h3 { font-size: clamp(1.25rem, 1.6vw, 1.55rem); letter-spacing: -.035em; font-we
 .project-info svg { flex: 0 0 2.35rem; width: 2.35rem; height: 2.35rem; color: var(--blue); }
 .project-info p { max-width: 60ch; font-size: .97rem; }
 .project-links { gap: clamp(1rem, 2.3vw, 2.5rem); font-weight: 700; font-size: .94rem; }
-.project-links a { white-space: nowrap; padding-block: .6rem; }
-.project-links a:first-child { color: var(--blue); }
-.project-links a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.project-links :is(a, button) { white-space: nowrap; padding-block: .6rem; }
+.project-links button { color: var(--blue); }
+.project-links :is(a, button):hover { text-decoration: underline; text-underline-offset: .3em; }
 .project-links span { margin-left: .25em; }
 .split { grid-template-columns: 1fr 2fr; }
 .about-copy p { font-size: clamp(1.2rem, 1.8vw, 1.7rem); letter-spacing: -.025em; line-height: 1.45; margin-bottom: 1.3rem; }

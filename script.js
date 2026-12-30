@@ -3,7 +3,7 @@ const content = {
     skip:'Pular para o conteúdo', nav:{about:'Sobre',projects:'Projetos',journey:'Experiência',skills:'Tecnologias',contact:'Contato'},
     hero:{availability:'Disponível para oportunidades',role:'Desenvolvedor web e software',copy:'Desenvolvo interfaces e integrações na Izzyblue Sistemas e crio produtos digitais para clientes como freelancer.',projects:'Ver projetos'},
     about:{p1:'Comecei em suporte técnico, ouvindo usuários e investigando problemas. Hoje, essa experiência me ajuda a entender o que cada pessoa precisa ao usar um sistema.',p2:'Na Izzyblue Sistemas, desenvolvo interfaces web, integro APIs e mantenho sistemas internos. Nos projetos freelance, trabalho da primeira tela à integração com o banco de dados.'},
-    projects:{title:'Projetos em destaque',openSourceTitle:'Open source',access:'Visitar projeto',github:'GitHub',site:'Visitar site',test:'Testar demo',code:'Ver código'},
+    projects:{title:'Projetos em destaque',openSourceTitle:'Open source',access:'Visitar projeto',github:'GitHub',close:'Fechar',loading:'Carregando…',error:'Não foi possível carregar a demo. Tente abrir novamente.',test:'Testar demo',code:'Ver código'},
     contact:{title:'Vamos conversar?',copyEmail:'Copiar e-mail',copied:'E-mail copiado.',top:'Voltar ao topo ↑'},
     preview:{overview:'Visão geral',students:'Alunos ativos',workouts:'Treinos concluídos',schedule:'Agenda',training:'Treino A · Inferiores',today:'Hoje',service:'Gesso Acartonado',quote:'Solicitar orçamento'},
     projectsData:{
@@ -22,7 +22,7 @@ const content = {
         {title:'Chatbot de Atendimento',description:'Chatbot que responde a partir de uma base de conhecimento, cita a fonte e admite quando não sabe.',tech:['FastAPI','Hugging Face'],mark:'chatbot',url:'https://github.com/carlosrenatom/07-chatbot'},
         {title:'Aventura 2D',description:'Jogo de plataforma 2D com moedas, inimigos, 3 fases, vidas e recorde salvo.',tech:['Godot','GDScript'],mark:'adventure',url:'https://github.com/carlosrenatom/08-godot-game'},
         {title:'Todo Lens',description:'Extensão que encontra, lista e gerencia comentários TODO, FIXME e NOTE.',tech:['TypeScript','VS Code API'],mark:'todo',url:'https://github.com/carlosrenatom/09-vscode-extension'},
-        {title:'Sistema de Gestão do Futebol Infantil',description:'Uma plataforma para apoiar a organização de atletas, treinos, presença, comunicados e relatórios de um programa municipal.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil',siteUrl:'https://treinoinfantil.netlify.app/'},
+        {title:'Sistema de Gestão do Futebol Infantil',description:'Uma plataforma para apoiar a organização de atletas, treinos, presença, comunicados e relatórios de um programa municipal.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil'},
         {title:'Laboratório de Desenvolvimento',description:'Uma coleção em evolução de interfaces, experimentos e soluções práticas para desenvolvimento web.',tech:['Web'],mark:'lab',url:'https://github.com/carlosrenatom'}
       ]
     },
@@ -33,7 +33,7 @@ const content = {
     skip:'Skip to content', nav:{about:'About',projects:'Projects',journey:'Experience',skills:'Technologies',contact:'Contact'},
     hero:{availability:'Open to opportunities',role:'Web and software developer',copy:'I build interfaces and API integrations at Izzyblue Sistemas and develop digital products for freelance clients.',projects:'View projects'},
     about:{p1:'I started in technical support, listening to users and investigating issues. That experience helps me understand what people need from the software they use.',p2:'At Izzyblue Sistemas, I build web interfaces, integrate APIs and maintain internal systems. My freelance work spans everything from the first screen to database integration.'},
-    projects:{title:'Featured projects',openSourceTitle:'Open source',access:'Visit project',github:'GitHub',site:'Visit site',test:'Try demo',code:'View code'},
+    projects:{title:'Featured projects',openSourceTitle:'Open source',access:'Visit project',github:'GitHub',close:'Close',loading:'Loading…',error:'Could not load the demo. Try opening it again.',test:'Try demo',code:'View code'},
     contact:{title:'Let’s talk',copyEmail:'Copy email',copied:'Email copied.',top:'Back to top ↑'},
     preview:{overview:'Overview',students:'Active students',workouts:'Completed workouts',schedule:'Schedule',training:'Workout A · Lower body',today:'Today',service:'Drywall',quote:'Request a quote'},
     projectsData:{
@@ -52,7 +52,7 @@ const content = {
         {title:'Customer Service Chatbot',description:'A chatbot that answers from a knowledge base, cites its sources, and acknowledges when it does not know the answer.',tech:['FastAPI','Hugging Face'],mark:'chatbot',url:'https://github.com/carlosrenatom/07-chatbot'},
         {title:'2D Adventure',description:'A 2D platform game with coins, enemies, 3 levels, lives, and a saved high score.',tech:['Godot','GDScript'],mark:'adventure',url:'https://github.com/carlosrenatom/08-godot-game'},
         {title:'Todo Lens',description:'An extension that finds, lists, and manages TODO, FIXME, and NOTE comments.',tech:['TypeScript','VS Code API'],mark:'todo',url:'https://github.com/carlosrenatom/09-vscode-extension'},
-        {title:'Youth Football Management System',description:'A platform that supports the organization of athletes, training sessions, attendance, announcements, and reports for a municipal program.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil',siteUrl:'https://treinoinfantil.netlify.app/'},
+        {title:'Youth Football Management System',description:'A platform that supports the organization of athletes, training sessions, attendance, announcements, and reports for a municipal program.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil'},
         {title:'Development Lab',description:'An evolving collection of interfaces, experiments, and practical web development solutions.',tech:['Web'],mark:'lab',url:'https://github.com/carlosrenatom'}
       ]
     },
@@ -61,18 +61,11 @@ const content = {
   }
 };
 
-const demoUrls={
-  lite:'https://carlosrenatom.github.io/lite-launcher/',
-  library:'https://cr-biblioteca-api.netlify.app/',
-  clinic:'https://cr-gestao-clinica.netlify.app/',
-  kanban:'https://cr-kanban-equipe.netlify.app/',
-  explorations:'https://cr-exploracoes-interativas.netlify.app/',
-  finance:'https://cr-financas-pessoais.netlify.app/',
-  dashboard:'https://cr-dashboard-vendas.netlify.app/',
-  chatbot:'https://cr-chatbot-atendimento.netlify.app/',
-  adventure:'https://cr-aventura-2d.netlify.app/',
-  todo:'https://cr-todo-lens.netlify.app/',
-};
+const demoDialog = document.getElementById('project-demo');
+const demoApp = document.getElementById('demo-app');
+const demoNote = demoDialog.querySelector('.demo-note');
+const demoClose = demoDialog.querySelector('.demo-close');
+let demoSession;
 
 const languageButton = document.querySelector('.language-toggle');
 const menuButton = document.querySelector('.menu-toggle');
@@ -128,8 +121,6 @@ function renderProjects(data) {
     </article>`).join('');
 
   document.getElementById('open-source-list').innerHTML = openSource.map(project => {
-    const demo = demoUrls[project.mark];
-    const site = demo ? demo + (language === 'en' ? '?en' : '') : project.siteUrl;
     const sourceLabel = project.mark === 'lab' ? labels.github : labels.code;
     return `
       <article class="project-row">
@@ -142,12 +133,52 @@ function renderProjects(data) {
           </div>
         </div>
         <div class="project-links">
-          ${site ? `<a href="${site}" target="_blank" rel="noreferrer">${demo ? labels.test : labels.site} <span aria-hidden="true">↗</span></a>` : ''}
+          ${project.mark === 'lab' ? '' : `<button type="button" data-demo="${project.mark}" aria-haspopup="dialog" aria-label="${labels.test} · ${project.title}">${labels.test} <span aria-hidden="true">↗</span></button>`}
           <a href="${project.url}" target="_blank" rel="noreferrer">${sourceLabel} <span aria-hidden="true">↗</span></a>
         </div>
       </article>`;
   }).join('');
 }
+
+async function openDemo(project) {
+  const labels = content[language].projects;
+  demoSession?.abort();
+  demoSession = new AbortController();
+  const {signal} = demoSession;
+  demoDialog.querySelector('h2').textContent = project.title;
+  demoDialog.querySelector('.repo-link').href = project.url;
+  demoClose.setAttribute('aria-label', labels.close);
+  demoNote.textContent = labels.loading;
+  const panel = document.createElement('div');
+  demoApp.replaceChildren(panel);
+  demoDialog.showModal();
+  demoDialog.scrollTop = 0;
+
+  try {
+    const {mount, description} = await import(`./demos/${project.mark}.js`);
+    if (signal.aborted) return;
+    demoNote.textContent = description[language];
+    await mount(panel, language === 'pt', signal);
+  } catch {
+    if (!signal.aborted) {
+      panel.replaceChildren();
+      demoNote.textContent = labels.error;
+    }
+  }
+}
+
+document.getElementById('open-source-list').addEventListener('click', event => {
+  const button = event.target.closest('button[data-demo]');
+  if (!button) return;
+  const project = content[language].projectsData.openSource.find(item => item.mark === button.dataset.demo);
+  if (project) openDemo(project);
+});
+demoClose.addEventListener('click', () => demoDialog.close());
+demoDialog.addEventListener('close', () => {
+  if (demoDialog.open) return;
+  demoSession.abort();
+  demoApp.replaceChildren();
+});
 
 function setLanguage(lang) {
   language = lang;

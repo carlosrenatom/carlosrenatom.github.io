@@ -10,8 +10,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=linkedin" />
-    <script src="script.js?v=lite-launcher" defer></script>
+    <link rel="stylesheet" href="style.css?v=modal" />
+    <link rel="stylesheet" href="demos/demo.css" />
+    <script src="script.js?v=modal" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
@@ -92,5 +93,16 @@
         </div>
       </section>
     </main>
+    <dialog id="project-demo" aria-labelledby="demo-title" closedby="any">
+      <header>
+        <h2 id="demo-title"></h2>
+        <button class="demo-close" type="button" autofocus aria-label="Fechar">×</button>
+      </header>
+      <div class="demo-details">
+        <p class="demo-note" role="status"></p>
+        <a class="repo-link" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </div>
+      <div id="demo-app"></div>
+    </dialog>
   </body>
 </html>
