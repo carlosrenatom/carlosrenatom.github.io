@@ -3,7 +3,7 @@ const content = {
     skip:'Pular para o conteúdo', nav:{about:'Sobre',projects:'Projetos',journey:'Experiência',skills:'Tecnologias',contact:'Contato'},
     hero:{availability:'Disponível para oportunidades',role:'Desenvolvedor web e software',copy:'Desenvolvo interfaces e integrações na Izzyblue Sistemas e crio produtos digitais para clientes como freelancer.',projects:'Ver projetos'},
     about:{p1:'Comecei em suporte técnico, ouvindo usuários e investigando problemas. Hoje, essa experiência me ajuda a entender o que cada pessoa precisa ao usar um sistema.',p2:'Na Izzyblue Sistemas, desenvolvo interfaces web, integro APIs e mantenho sistemas internos. Nos projetos freelance, trabalho da primeira tela à integração com o banco de dados.'},
-    projects:{title:'Projetos em destaque',openSourceTitle:'Open source',access:'Visitar projeto',github:'GitHub',close:'Fechar',loading:'Carregando…',error:'Não foi possível carregar a demo. Tente abrir novamente.',test:'Testar demo',code:'Ver código'},
+    projects:{title:'Projetos em destaque',openSourceTitle:'Open source',access:'Visitar projeto',github:'GitHub',site:'Visitar site',close:'Fechar',loading:'Carregando…',error:'Não foi possível carregar a demo. Tente abrir novamente.',test:'Testar demo',code:'Ver código'},
     contact:{title:'Vamos conversar?',copyEmail:'Copiar e-mail',copied:'E-mail copiado.',top:'Voltar ao topo ↑'},
     preview:{overview:'Visão geral',students:'Alunos ativos',workouts:'Treinos concluídos',schedule:'Agenda',training:'Treino A · Inferiores',today:'Hoje',service:'Gesso Acartonado',quote:'Solicitar orçamento'},
     projectsData:{
@@ -22,7 +22,7 @@ const content = {
         {title:'Chatbot de Atendimento',description:'Chatbot que responde a partir de uma base de conhecimento, cita a fonte e admite quando não sabe.',tech:['FastAPI','Hugging Face'],mark:'chatbot',url:'https://github.com/carlosrenatom/07-chatbot'},
         {title:'Aventura 2D',description:'Jogo de plataforma 2D com moedas, inimigos, 3 fases, vidas e recorde salvo.',tech:['Godot','GDScript'],mark:'adventure',url:'https://github.com/carlosrenatom/08-godot-game'},
         {title:'Todo Lens',description:'Extensão que encontra, lista e gerencia comentários TODO, FIXME e NOTE.',tech:['TypeScript','VS Code API'],mark:'todo',url:'https://github.com/carlosrenatom/09-vscode-extension'},
-        {title:'Sistema de Gestão do Futebol Infantil',description:'Uma plataforma para apoiar a organização de atletas, treinos, presença, comunicados e relatórios de um programa municipal.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil'},
+        {title:'Sistema de Gestão do Futebol Infantil',description:'Uma plataforma para apoiar a organização de atletas, treinos, presença, comunicados e relatórios de um programa municipal.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil',siteUrl:'https://treinoinfantil.netlify.app/'},
         {title:'Laboratório de Desenvolvimento',description:'Uma coleção em evolução de interfaces, experimentos e soluções práticas para desenvolvimento web.',tech:['Web'],mark:'lab',url:'https://github.com/carlosrenatom'}
       ]
     },
@@ -33,7 +33,7 @@ const content = {
     skip:'Skip to content', nav:{about:'About',projects:'Projects',journey:'Experience',skills:'Technologies',contact:'Contact'},
     hero:{availability:'Open to opportunities',role:'Web and software developer',copy:'I build interfaces and API integrations at Izzyblue Sistemas and develop digital products for freelance clients.',projects:'View projects'},
     about:{p1:'I started in technical support, listening to users and investigating issues. That experience helps me understand what people need from the software they use.',p2:'At Izzyblue Sistemas, I build web interfaces, integrate APIs and maintain internal systems. My freelance work spans everything from the first screen to database integration.'},
-    projects:{title:'Featured projects',openSourceTitle:'Open source',access:'Visit project',github:'GitHub',close:'Close',loading:'Loading…',error:'Could not load the demo. Try opening it again.',test:'Try demo',code:'View code'},
+    projects:{title:'Featured projects',openSourceTitle:'Open source',access:'Visit project',github:'GitHub',site:'Visit site',close:'Close',loading:'Loading…',error:'Could not load the demo. Try opening it again.',test:'Try demo',code:'View code'},
     contact:{title:'Let’s talk',copyEmail:'Copy email',copied:'Email copied.',top:'Back to top ↑'},
     preview:{overview:'Overview',students:'Active students',workouts:'Completed workouts',schedule:'Schedule',training:'Workout A · Lower body',today:'Today',service:'Drywall',quote:'Request a quote'},
     projectsData:{
@@ -52,7 +52,7 @@ const content = {
         {title:'Customer Service Chatbot',description:'A chatbot that answers from a knowledge base, cites its sources, and acknowledges when it does not know the answer.',tech:['FastAPI','Hugging Face'],mark:'chatbot',url:'https://github.com/carlosrenatom/07-chatbot'},
         {title:'2D Adventure',description:'A 2D platform game with coins, enemies, 3 levels, lives, and a saved high score.',tech:['Godot','GDScript'],mark:'adventure',url:'https://github.com/carlosrenatom/08-godot-game'},
         {title:'Todo Lens',description:'An extension that finds, lists, and manages TODO, FIXME, and NOTE comments.',tech:['TypeScript','VS Code API'],mark:'todo',url:'https://github.com/carlosrenatom/09-vscode-extension'},
-        {title:'Youth Football Management System',description:'A platform that supports the organization of athletes, training sessions, attendance, announcements, and reports for a municipal program.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil'},
+        {title:'Youth Football Management System',description:'A platform that supports the organization of athletes, training sessions, attendance, announcements, and reports for a municipal program.',tech:['HTML5','CSS3','JavaScript','Chart.js','localStorage'],mark:'football',url:'https://github.com/carlosrenatom/sistema-gestao-futebol-infantil',siteUrl:'https://treinoinfantil.netlify.app/'},
         {title:'Development Lab',description:'An evolving collection of interfaces, experiments, and practical web development solutions.',tech:['Web'],mark:'lab',url:'https://github.com/carlosrenatom'}
       ]
     },
@@ -133,7 +133,8 @@ function renderProjects(data) {
           </div>
         </div>
         <div class="project-links">
-          ${project.mark === 'lab' ? '' : `<button type="button" data-demo="${project.mark}" aria-haspopup="dialog" aria-label="${labels.test} · ${project.title}">${labels.test} <span aria-hidden="true">↗</span></button>`}
+          ${project.siteUrl ? `<a href="${project.siteUrl}" target="_blank" rel="noreferrer">${labels.site} <span aria-hidden="true">↗</span></a>` : ''}
+          ${project.mark === 'lab' || project.siteUrl ? '' : `<button type="button" data-demo="${project.mark}" aria-haspopup="dialog" aria-label="${labels.test} · ${project.title}">${labels.test} <span aria-hidden="true">↗</span></button>`}
           <a href="${project.url}" target="_blank" rel="noreferrer">${sourceLabel} <span aria-hidden="true">↗</span></a>
         </div>
       </article>`;

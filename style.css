@@ -174,7 +174,7 @@ h3 { font-size: clamp(1.25rem, 1.6vw, 1.55rem); letter-spacing: -.035em; font-we
 .project-info p { max-width: 60ch; font-size: .97rem; }
 .project-links { gap: clamp(1rem, 2.3vw, 2.5rem); font-weight: 700; font-size: .94rem; }
 .project-links :is(a, button) { white-space: nowrap; padding-block: .6rem; }
-.project-links button { color: var(--blue); }
+.project-links button, .project-links a:first-child { color: var(--blue); }
 .project-links :is(a, button):hover { text-decoration: underline; text-underline-offset: .3em; }
 .project-links span { margin-left: .25em; }
 .split { grid-template-columns: 1fr 2fr; }
